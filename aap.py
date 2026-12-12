@@ -520,7 +520,7 @@ elif page == "Dataset Analysis":
         "", "Unknown"
     ).value_counts()
 
-    st.bar_chart(industry_counts)
+    st.pie_chart(industry_counts)
 
     st.divider()
 
