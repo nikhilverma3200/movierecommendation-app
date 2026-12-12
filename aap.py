@@ -334,25 +334,25 @@ if page == "Home":
     )
 
     # Dataset statistics
-    col1, col2, col3 = st.columns(3)
+    #col1, col2, col3 = st.columns(3)
 
-    with col1:
-        st.metric(
-            "Total Movies",
-            len(movies)
-        )
+    #with col1:
+        #st.metric(
+            #"Total Movies",
+            #len(movies)
+        #)
 
-    with col2:
-        st.metric(
-            "Released Movies",
-            len(released_movies)
-        )
+    #with col2:
+        #st.metric(
+            #"Released Movies",
+            #len(released_movies)
+        #)
 
-    with col3:
-        st.metric(
-            "Upcoming Movies",
-            len(upcoming_movies)
-        )
+    #with col3:
+        #st.metric(
+            #"Upcoming Movies",
+            #len(upcoming_movies)
+        #)
 
     st.divider()
 
@@ -520,7 +520,7 @@ elif page == "Dataset Analysis":
         "", "Unknown"
     ).value_counts()
 
-    st.pie_chart(industry_counts)
+    st.bar_chart(industry_counts)
 
     st.divider()
 
